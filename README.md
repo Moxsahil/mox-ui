@@ -154,10 +154,9 @@ Found a bug? [Open an issue](https://github.com/Moxsahil/mox-ui/issues).
 
 ## Credits
 
-Mox UI began as a fork of [MOX UI](https://github.com/Moxsahil/mox-ui) by
-[@Mox_sahil01](https://x.com/Mox_sahil01), and is MIT licensed under the terms of that
-original work. The component code is inherited from it; the Mox UI name, logo and site
-design are separate.
+Mox UI is built and maintained by [Sahil Barak](https://github.com/Moxsahil)
+([@Mox_sahil01](https://x.com/Mox_sahil01) on X). It grew out of MOX UI, an earlier
+version of this library that Sahil also built, and is MIT licensed.
 
 ## License
 
